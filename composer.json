@@ -1,0 +1,16 @@
+{
+  "name": "mhmfajar/codeigniter-payment-orchestrator",
+  "description": "CodeIgniter 4 adapter for PHP Payment Orchestrator.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Mhmfajar\\PaymentOrchestratorCodeIgniter\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^7.3 || ^8.0",
+    "mhmfajar/php-payment-orchestrator": "^0.1",
+    "codeigniter4/framework": "^4.0"
+  }
+}
